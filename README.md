@@ -21,7 +21,6 @@
 </div>
 
 <br />
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:51ffff,100:0d1117&height=2" width="100%" alt="" />
 
 <h3 align="center">01 // SYSTEM PROFILE</h3>
@@ -43,6 +42,7 @@ ask_me_about = ["Python", "Algorithm Benchmarking", "Hardware", "Competitive Gam
 <br />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:51ffff,100:0d1117&height=2" width="100%" alt="" />
+
 <h3 align="center">02 // TECH ARSENAL</h3>
 <p align="center"><sub>CORE STACK, LIBRARIES &amp; INFRASTRUCTURE</sub></p>
 
