@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:0a101d,100:1a2f4b&height=230&section=header&text=DIEGO%20CISNEROS&fontSize=56&fontColor=F0F8FF&fontAlignY=38&desc=PYTHON%20%26%20RUST%20BACKEND%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20CYBERSECURITY&descAlignY=62&descSize=14&animation=fadeIn" width="100%" alt="Diego Cisneros" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,55:0a101d,100:1a2f4b&height=230&section=header&text=DIEGO%20CISNEROS&fontSize=56&fontColor=F0F8FF&fontAlignY=38&desc=PYTHON%20%26amp%3B%20RUST%20BACKEND%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20CYBERSECURITY&descAlignY=62&descSize=14&animation=fadeIn" width="100%" alt="Diego Cisneros" />
 
   <br />
 
@@ -105,7 +105,7 @@
 <p align="center"><sub>LIVE METRICS, STREAK &amp; LANGUAGE DISTRIBUTION</sub></p>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ker825&bg_color=000000&color=f0f8ff&line=51ffff&point=c678dd&area=true&area_color=61afef&radius=8&hide_title=true&hide_border=true" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ker825&bg_color=000000&color=f0f8ff&line=51ffff&point=c678dd&area=true&area_color=61afef&radius=8&hide_title=true&hide_border=true" width="100%" alt="Contribution Graph" />
 
   <br /><br />
 
