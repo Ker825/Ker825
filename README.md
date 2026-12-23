@@ -21,27 +21,48 @@
 </div>
 
 <br />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:51ffff,100:0d1117&height=2" width="100%" alt="" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:51ffff,100:0d1117&height=2" width="100%" height="2" alt="" />
 
 <h3 align="center">01 // SYSTEM PROFILE</h3>
 <p align="center"><sub>IDENTITY, ARCHITECTURE FOCUS &amp; CORE INTERESTS</sub></p>
 
-~~~toml
-[identity]
-name = "Diego Cisneros"
-degree = "B.S. in Computer Science @ UABJO"
-location = "Oaxaca, Mexico"
-role = "Backend-Oriented Developer"
-
-[focus]
-primary = ["Python", "Rust", "Modern Backend Architectures", "Clean Code"]
-expanding = ["Cybersecurity", "Linux Environments", "Systems Performance"]
-ask_me_about = ["Python", "Algorithm Benchmarking", "Hardware", "Competitive Gaming"]
-~~~
+<div align="center">
+  <table>
+    <tr>
+      <th align="left">FIELD</th>
+      <th align="left">SPECIFICATION</th>
+    </tr>
+    <tr>
+      <td><code>IDENTITY</code></td>
+      <td>Diego Cisneros &mdash; Backend-Oriented Developer</td>
+    </tr>
+    <tr>
+      <td><code>EDUCATION</code></td>
+      <td>B.S. in Computer Science @ UABJO</td>
+    </tr>
+    <tr>
+      <td><code>LOCATION</code></td>
+      <td>Oaxaca, Mexico</td>
+    </tr>
+    <tr>
+      <td><code>PRIMARY</code></td>
+      <td>Python &bull; Rust &bull; Modern Backend Architectures &bull; Clean Code</td>
+    </tr>
+    <tr>
+      <td><code>EXPANDING</code></td>
+      <td>Cybersecurity &bull; Linux Environments &bull; Systems Performance</td>
+    </tr>
+    <tr>
+      <td><code>ASK ME ABOUT</code></td>
+      <td>Python &bull; Algorithm Benchmarking &bull; Hardware &bull; Competitive Gaming</td>
+    </tr>
+  </table>
+</div>
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:51ffff,100:0d1117&height=2" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:51ffff,100:0d1117&height=2" width="100%" height="2" alt="" />
 
 <h3 align="center">02 // TECH ARSENAL</h3>
 <p align="center"><sub>CORE STACK, LIBRARIES &amp; INFRASTRUCTURE</sub></p>
@@ -62,36 +83,34 @@ ask_me_about = ["Python", "Algorithm Benchmarking", "Hardware", "Competitive Gam
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:51ffff,100:000000&height=2" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:51ffff,100:0d1117&height=2" width="100%" height="2" alt="" />
 
 <h3 align="center">03 // FEATURED DEPLOYMENTS</h3>
 <p align="center"><sub>SELECTED PUBLIC REPOSITORIES</sub></p>
 
 <div align="center">
   <a href="https://github.com/Ker825/QuickSort">
-    <img src="https://github-stats-extended.vercel.app/api/pin?username=Ker825&repo=QuickSort&bg_color=000000&title_color=51ffff&text_color=f0f8ff&icon_color=c678dd&border_color=1f2937&border_radius=8&show_owner=true" alt="QuickSort" />
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=Ker825&repo=QuickSort&bg_color=000000&title_color=51ffff&text_color=f0f8ff&icon_color=c678dd&border_color=1f2937&border_radius=8&show_owner=true" width="48%" alt="QuickSort" />
   </a>
-  &nbsp;
   <a href="https://github.com/Ker825/Rika-Manga-Color">
-    <img src="https://github-stats-extended.vercel.app/api/pin?username=Ker825&repo=Rika-Manga-Color&bg_color=000000&title_color=51ffff&text_color=f0f8ff&icon_color=c678dd&border_color=1f2937&border_radius=8&show_owner=true" alt="Rika-Manga-Color" />
+    <img src="https://github-stats-extended.vercel.app/api/pin?username=Ker825&repo=Rika-Manga-Color&bg_color=000000&title_color=51ffff&text_color=f0f8ff&icon_color=c678dd&border_color=1f2937&border_radius=8&show_owner=true" width="48%" alt="Rika-Manga-Color" />
   </a>
 </div>
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:51ffff,100:000000&height=2" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:51ffff,100:0d1117&height=2" width="100%" height="2" alt="" />
 
 <h3 align="center">04 // TELEMETRY &amp; ACTIVITY</h3>
 <p align="center"><sub>LIVE METRICS, STREAK &amp; LANGUAGE DISTRIBUTION</sub></p>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ker825&bg_color=000000&color=f0f8ff&line=51ffff&point=c678dd&area=true&area_color=61afef&border_color=1f2937&radius=8&hide_title=true" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ker825&bg_color=000000&color=f0f8ff&line=51ffff&point=c678dd&area=true&area_color=61afef&radius=8&hide_title=true&hide_border=true" width="100%" alt="Contribution Graph" />
 
   <br /><br />
 
-  <img src="https://github-stats-extended.vercel.app/api?username=Ker825&bg_color=000000&title_color=51ffff&text_color=f0f8ff&icon_color=61afef&border_color=1f2937&border_radius=8&show_icons=true" height="170" alt="GitHub Stats" />
-  &nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ker825&background=000000&ring=51ffff&fire=ef596f&currStreakLabel=51ffff&sideLabels=61afef&currStreakNum=f0f8ff&sideNums=f0f8ff&dates=8b949e&border=1f2937&border_radius=8" height="170" alt="GitHub Streak" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Ker825&card_width=495&bg_color=000000&title_color=51ffff&text_color=f0f8ff&icon_color=61afef&border_color=1f2937&border_radius=8&show_icons=true" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ker825&background=000000&ring=51ffff&fire=ef596f&currStreakLabel=51ffff&sideLabels=61afef&currStreakNum=f0f8ff&sideNums=f0f8ff&dates=8b949e&border=1f2937&border_radius=8" width="49%" alt="GitHub Streak" />
 
   <br /><br />
 
@@ -101,7 +120,7 @@ ask_me_about = ["Python", "Algorithm Benchmarking", "Hardware", "Competitive Gam
 
   <img src="https://komarev.com/ghpvc/?username=Ker825&label=SIGNAL%20HITS&color=61afef&style=flat-square" alt="Profile Views" />
 
-  <br />
+  <br /><br />
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a2f4b,45:0a101d,100:000000&height=110&section=footer" width="100%" alt="" />
 </div>
